@@ -271,7 +271,7 @@ Authorization: Bearer TOKEN_PALSU
 
 Hasil: **403 Forbidden** – Token tidak valid.
 
-![Invalid Token](./ss_postman/Post_Gagal_Palsu.png)
+![Invalid Token](./ss_postman/Post_Token_Palsu.png)
 
 ---
 
@@ -289,7 +289,7 @@ Authorization: Bearer <ACCESS_TOKEN_ADMIN>
 
 Hasil: **201 Created**
 
-![Create Product](./ss_postman/Post_Gagal_Sukses.png)
+![Create Product](./ss_postman/Post_Token_Sukses.png)
 
 ---
 
