@@ -215,7 +215,7 @@ GET /api/v1/products/public
 
 Hasil: **401 Unauthorized**
 
-![Public No API Key](./ss_postman/Get_Key_Hilang.png)
+![Public No API Key](./ss_postman/GET_Key_Hilang.png)
 
 ---
 
@@ -229,7 +229,7 @@ x-api-key: API_KEY_PALSU
 
 Hasil: **401 Unauthorized**
 
-![Public Invalid API Key](./ss_postman/Get_Key_Palsu.png)
+![Public Invalid API Key](./ss_postman/GET_Key_Palsu.png)
 
 ---
 
@@ -243,7 +243,7 @@ x-api-key: PRACTICUM_API_KEY_A_1234567890
 
 Hasil: **200 OK** – Data produk berhasil ditampilkan.
 
-![Public Valid API Key](./ss_postman/Get_Key_Valid.png)
+![Public Valid API Key](./ss_postman/GET_Key_Hilang.png)
 
 ---
 
